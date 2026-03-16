@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الصور</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .gallery {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 600px;
+            width: 100%;
+        }
+        .gallery img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .gallery img:hover {
+            transform: scale(1.02);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gallery">
+        <img src="https://i.postimg.cc/0yNHfY2d/IMG-20260316-WA0014.jpg" alt="صورة 1">
+        <img src="https://i.postimg.cc/XYvD8f7k/IMG-20260316-WA0013.jpg" alt="صورة 2">
+        <img src="https://i.postimg.cc/MpGrD7Kj/IMG-20260316-WA0012.jpg" alt="صورة 3">
+    </div>
+
+</body>
+</html>
